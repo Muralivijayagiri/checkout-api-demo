@@ -1,0 +1,13 @@
+{
+  "name": "checkout-api-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Express demo repo for automated bug triage testing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
